@@ -30,7 +30,7 @@ The system uses manually entered or sample sensor and weather data to monitor so
 Screenshots of the application output are available in the `screenshots` folder.
 
 ## Team Members
-Add your four team members' names here.
+Arjun, Aashish, Anirudh, Aarhan 
 
 ## Project
 AgroSense – Smart Farming Crop Monitoring & Analytics System
