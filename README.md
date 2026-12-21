@@ -29,6 +29,9 @@ The system uses manually entered or sample sensor and weather data to monitor so
 ## Project Output
 Screenshots of the application output are available in the `screenshots` folder.
 
+## Team Name
+Mbappe N Co
+
 ## Team Members
 Arjun, Aashish, Anirudh, Aarhan 
 
